@@ -1,0 +1,164 @@
+
+========== BOOK & AUTHOR FILTER SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Filter books by genre
+4. Search books by author
+5. Filter books by minimum rating
+6. Filter books by publication-year range
+7. Sort books by rating (high to low)
+8. Sort books by year (newest to oldest)
+0. Exit
+=================================================
+Enter your choice: 
+--- Add a Book ---
+Enter book title: Enter author name: Enter genre: Enter publication year (1000-2026): Enter rating (0.0 to 5.0): Book added successfully.
+
+========== BOOK & AUTHOR FILTER SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Filter books by genre
+4. Search books by author
+5. Filter books by minimum rating
+6. Filter books by publication-year range
+7. Sort books by rating (high to low)
+8. Sort books by year (newest to oldest)
+0. Exit
+=================================================
+Enter your choice: 
+--- Add a Book ---
+Enter book title: Enter author name: Enter genre: Enter publication year (1000-2026): Enter rating (0.0 to 5.0): Book added successfully.
+
+========== BOOK & AUTHOR FILTER SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Filter books by genre
+4. Search books by author
+5. Filter books by minimum rating
+6. Filter books by publication-year range
+7. Sort books by rating (high to low)
+8. Sort books by year (newest to oldest)
+0. Exit
+=================================================
+Enter your choice: 
+Enter genre to search: 
+No.  Title                     Author               Genre           Year     Rating  
+-------------------------------------------------------------------------------
+1    The Alchemist             Paulo Coelho         Fiction         1988     4.5     
+
+1 book(s) found in this genre.
+
+========== BOOK & AUTHOR FILTER SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Filter books by genre
+4. Search books by author
+5. Filter books by minimum rating
+6. Filter books by publication-year range
+7. Sort books by rating (high to low)
+8. Sort books by year (newest to oldest)
+0. Exit
+=================================================
+Enter your choice: 
+Enter author name or part of the name: 
+No.  Title                     Author               Genre           Year     Rating  
+-------------------------------------------------------------------------------
+2    Wings of Fire             A P J Abdul Kalam    Biography       1999     4.8     
+
+1 book(s) found for this author search.
+
+========== BOOK & AUTHOR FILTER SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Filter books by genre
+4. Search books by author
+5. Filter books by minimum rating
+6. Filter books by publication-year range
+7. Sort books by rating (high to low)
+8. Sort books by year (newest to oldest)
+0. Exit
+=================================================
+Enter your choice: 
+Enter minimum rating (0.0 to 5.0): 
+No.  Title                     Author               Genre           Year     Rating  
+-------------------------------------------------------------------------------
+1    The Alchemist             Paulo Coelho         Fiction         1988     4.5     
+2    Wings of Fire             A P J Abdul Kalam    Biography       1999     4.8     
+
+2 book(s) match the rating filter.
+
+========== BOOK & AUTHOR FILTER SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Filter books by genre
+4. Search books by author
+5. Filter books by minimum rating
+6. Filter books by publication-year range
+7. Sort books by rating (high to low)
+8. Sort books by year (newest to oldest)
+0. Exit
+=================================================
+Enter your choice: 
+Enter starting year: Enter ending year: 
+No.  Title                     Author               Genre           Year     Rating  
+-------------------------------------------------------------------------------
+1    The Alchemist             Paulo Coelho         Fiction         1988     4.5     
+2    Wings of Fire             A P J Abdul Kalam    Biography       1999     4.8     
+
+2 book(s) found in this year range.
+
+========== BOOK & AUTHOR FILTER SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Filter books by genre
+4. Search books by author
+5. Filter books by minimum rating
+6. Filter books by publication-year range
+7. Sort books by rating (high to low)
+8. Sort books by year (newest to oldest)
+0. Exit
+=================================================
+Enter your choice: 
+Books sorted by rating (highest to lowest):
+
+No.  Title                     Author               Genre           Year     Rating  
+-------------------------------------------------------------------------------
+1    Wings of Fire             A P J Abdul Kalam    Biography       1999     4.8     
+2    The Alchemist             Paulo Coelho         Fiction         1988     4.5     
+
+Total books: 2
+
+========== BOOK & AUTHOR FILTER SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Filter books by genre
+4. Search books by author
+5. Filter books by minimum rating
+6. Filter books by publication-year range
+7. Sort books by rating (high to low)
+8. Sort books by year (newest to oldest)
+0. Exit
+=================================================
+Enter your choice: 
+Books sorted by publication year (newest to oldest):
+
+No.  Title                     Author               Genre           Year     Rating  
+-------------------------------------------------------------------------------
+1    Wings of Fire             A P J Abdul Kalam    Biography       1999     4.8     
+2    The Alchemist             Paulo Coelho         Fiction         1988     4.5     
+
+Total books: 2
+
+========== BOOK & AUTHOR FILTER SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Filter books by genre
+4. Search books by author
+5. Filter books by minimum rating
+6. Filter books by publication-year range
+7. Sort books by rating (high to low)
+8. Sort books by year (newest to oldest)
+0. Exit
+=================================================
+Enter your choice: 
+Thank you for using the Book & Author Filter System.
